@@ -254,7 +254,7 @@ and the original paper:
 
 ## License
 
-This is research code implementing the model from the cited paper. Please check with the paper authors regarding licensing.
+See the LICENSE file in this repository.
 
 ## Contact
 
