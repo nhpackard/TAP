@@ -1,0 +1,18 @@
+
+
+Evolving Cellular Automata
+
+N. Packard
+
+J. McCaskill
+
+
+We explore a model of evolving binary cellular automata, where the 1 state is alive, endowed with a genome
+that determines its dynamics, resulting in a spatially inhomogeneous cellular automaton with evolving local
+rules.  The local rules may be organized hierarchically according to the complexity of a living cell's
+perception of its neighborhood state, enabling the study of evolution of organismic complexity. A new
+innovation to the model will be presented, whereby the living cells are coupled to a spatially distributed
+resource field harvested by the living organisms, with resources required for reproduction.  The
+introduction of resource requirements sharpens the evolutionary dynamics, as measured using evolutionary
+activity.
+
