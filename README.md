@@ -234,7 +234,11 @@ Steel, M., Hordijk, W., & Kauffman, S. A. (2020). Dynamics of a birth-death proc
 
 ## Citation
 
-If you use this code, please cite the original paper:
+If you use this code, please cite this repo:
+
+https://github.com/nhpackard/TAP
+
+and the original paper:
 
 ```bibtex
 @article{hordijk2023emergence,
